@@ -80,6 +80,7 @@ Ivy supports the following database providers. Click on any provider for detaile
 ### Cloud Databases
 
 - **[Supabase](02_Supabase.md)** - Open-source Firebase alternative with PostgreSQL
+- **[Floo](02_Floo.md)** - Managed PostgreSQL for apps built and run with your agent
 - **[Google Spanner](02_GoogleSpanner.md)** - Globally distributed database
 - **[Snowflake](02_Snowflake.md)** - Cloud data platform
 
